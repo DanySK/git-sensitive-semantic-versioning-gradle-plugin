@@ -1,3 +1,14 @@
+## [7.3.7](https://github.com/DanySK/git-sensitive-semantic-versioning-gradle-plugin/compare/7.3.6...7.3.7) (2026-12-02)
+
+### Dependency updates
+
+* **core-deps:** update dependency org.jetbrains.kotlin.jvm to v2.5.0 ([#1368](https://github.com/DanySK/git-sensitive-semantic-versioning-gradle-plugin/issues/1368)) ([6c73973](https://github.com/DanySK/git-sensitive-semantic-versioning-gradle-plugin/commit/6c73973ae88091d56fe746cdfc875eff5f8912be))
+* **deps:** update plugin publishoncentral to v9.3.4 ([#1367](https://github.com/DanySK/git-sensitive-semantic-versioning-gradle-plugin/issues/1367)) ([81f27d0](https://github.com/DanySK/git-sensitive-semantic-versioning-gradle-plugin/commit/81f27d07eac2190b7b1cf05f2ab7451c2cfcb56c))
+
+### Build and continuous integration
+
+* **deps:** update actions/setup-node action to v7.2.0 ([#1366](https://github.com/DanySK/git-sensitive-semantic-versioning-gradle-plugin/issues/1366)) ([aab1913](https://github.com/DanySK/git-sensitive-semantic-versioning-gradle-plugin/commit/aab1913c52947a67593185ef18d39a2ee99d6620))
+
 ## [7.3.6](https://github.com/DanySK/git-sensitive-semantic-versioning-gradle-plugin/compare/7.3.5...7.3.6) (2026-11-27)
 
 ### Dependency updates
