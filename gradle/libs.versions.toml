@@ -1,6 +1,6 @@
 [versions]
 dokka = "2.3.0"
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 kotest = "6.2.7"
 spock = "2.5-groovy-4.0"
 
