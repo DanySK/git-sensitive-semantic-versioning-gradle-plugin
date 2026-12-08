@@ -1,3 +1,14 @@
+## [7.3.8](https://github.com/DanySK/git-sensitive-semantic-versioning-gradle-plugin/compare/7.3.7...7.3.8) (2026-12-08)
+
+### Dependency updates
+
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.161 ([#1370](https://github.com/DanySK/git-sensitive-semantic-versioning-gradle-plugin/issues/1370)) ([3807dbe](https://github.com/DanySK/git-sensitive-semantic-versioning-gradle-plugin/commit/3807dbed4cf0b404fb2f28b70f07f0e93d31fb85))
+* **deps:** update node.js to 26.14 ([#1369](https://github.com/DanySK/git-sensitive-semantic-versioning-gradle-plugin/issues/1369)) ([6621502](https://github.com/DanySK/git-sensitive-semantic-versioning-gradle-plugin/commit/6621502da289d4fa368980951232d78c58c3edcb))
+
+### Documentation
+
+* **deps:** update dependency org.jetbrains.dokka to v2.3.1 ([#1372](https://github.com/DanySK/git-sensitive-semantic-versioning-gradle-plugin/issues/1372)) ([d90f5e0](https://github.com/DanySK/git-sensitive-semantic-versioning-gradle-plugin/commit/d90f5e0e3e7fb2702ef5d008c8c94343cb103974))
+
 ## [7.3.7](https://github.com/DanySK/git-sensitive-semantic-versioning-gradle-plugin/compare/7.3.6...7.3.7) (2026-12-02)
 
 ### Dependency updates
