@@ -1,3 +1,13 @@
+## [7.3.9](https://github.com/DanySK/git-sensitive-semantic-versioning-gradle-plugin/compare/7.3.8...7.3.9) (2026-12-10)
+
+### Dependency updates
+
+* **core-deps:** update gradle to v9.9.4 ([#1376](https://github.com/DanySK/git-sensitive-semantic-versioning-gradle-plugin/issues/1376)) ([464ab51](https://github.com/DanySK/git-sensitive-semantic-versioning-gradle-plugin/commit/464ab5165a3b044ab48e91e56ebeaf90c3674c4b))
+* **deps:** update node.js to 26.15 ([#1375](https://github.com/DanySK/git-sensitive-semantic-versioning-gradle-plugin/issues/1375)) ([be04dfe](https://github.com/DanySK/git-sensitive-semantic-versioning-gradle-plugin/commit/be04dfe49851724f5cb399908640470c3aff716d))
+* **deps:** update plugin com.gradle.develocity to v4.6.2 ([#1371](https://github.com/DanySK/git-sensitive-semantic-versioning-gradle-plugin/issues/1371)) ([37d7ae0](https://github.com/DanySK/git-sensitive-semantic-versioning-gradle-plugin/commit/37d7ae03ccb0888a38388022d53d338c969df295))
+* **deps:** update plugin multijvmtesting to v4.5.15 ([#1373](https://github.com/DanySK/git-sensitive-semantic-versioning-gradle-plugin/issues/1373)) ([e5ba21c](https://github.com/DanySK/git-sensitive-semantic-versioning-gradle-plugin/commit/e5ba21c401f170da1de1f16b0edb8b34be7041d0))
+* **deps:** update plugin publishoncentral to v9.3.5 ([#1374](https://github.com/DanySK/git-sensitive-semantic-versioning-gradle-plugin/issues/1374)) ([53bc5dc](https://github.com/DanySK/git-sensitive-semantic-versioning-gradle-plugin/commit/53bc5dcee358b31bd14d16ecb57c9e26c3578381))
+
 ## [7.3.8](https://github.com/DanySK/git-sensitive-semantic-versioning-gradle-plugin/compare/7.3.7...7.3.8) (2026-12-08)
 
 ### Dependency updates
